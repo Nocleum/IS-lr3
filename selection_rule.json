@@ -1,0 +1,9 @@
+{
+  "candidates": ["bm25", "rrf", "rrf_ce"],
+  "primary_metric": "mrr@3",
+  "tie_break_metrics": ["recall@3"],
+  "simplicity_order": ["bm25", "rrf", "rrf_ce"],
+  "rule": "Choose the candidate with highest dev MRR@3; ties broken by highest dev Recall@3; exact tie broken by simplest candidate in the declared order.",
+  "dense_role": "baseline only; never a selection candidate",
+  "holdout_policy": "selection.json is frozen before any holdout retrieval or generation"
+}

@@ -1,0 +1,49 @@
+{
+  "lr2_source": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr2",
+  "source_git_commit": "dad6f2ef76a99b596251d9db96df6c4b04bf1890",
+  "source_git_dirty": false,
+  "source_worktree_dirty": false,
+  "source_dirty_files": [],
+  "source_code_dirty_files": [],
+  "copied": [
+    "data/corpus.jsonl",
+    "data/claims_dev.jsonl",
+    "data/claims_dev_labeled.jsonl",
+    "data/splits.json",
+    "data/manifest.json",
+    "index/vectors.npy",
+    "index/doc_map.jsonl",
+    "index/documents.jsonl",
+    "index/rankings.jsonl",
+    "index/passport.json",
+    "index/manifest.json",
+    "configs/lr2.yaml",
+    "endpoint.yaml",
+    "response_schema.json",
+    "prompts/system.txt",
+    "prompts/rag_user.txt",
+    "prompts/llm_only_user.txt",
+    "data/lr2_source_runs/exp1_20261204_111005_15896a",
+    "data/lr2_source_runs/exp2_20261204_111415_6e4a33"
+  ],
+  "corpus_records": 5183,
+  "embedding_shape": [
+    5183,
+    384
+  ],
+  "dev_records": 90,
+  "holdout_records": 210,
+  "qplus_dev": 60,
+  "qplus_holdout": 128,
+  "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "dense_vectors_sha256": "89b4594b7e5e417df54b8a78479c7f19996de2baacc0ce755b17448c359dfdf9",
+  "dense_encoder": "BAAI/bge-small-en-v1.5",
+  "dense_revision": "main",
+  "lr2_config_sha256": "ac71a638d15b845aca392a2af5a861d36d7f60fcb960ae7ee6b77ab0be251641",
+  "endpoint_sha256": "15c186c95dc8b46527ff0733cc2bfee24f7160fe049846e3a0a149b7e70e4478",
+  "response_schema_sha256": "80f146e409affe43a5966473e65f6a20a7cf545c5380e2455544ce98b0d64fcf",
+  "prompt_hashes": {
+    "system.txt": "10c3dfec0b98bebf737ef9dfa3ccaf4434db8476c1b34674b76f92851d6900ab",
+    "rag_user.txt": "fba46f37e9e88d041df17f5d9663e255e757c1784be1da153eabd944506fe39b"
+  }
+}

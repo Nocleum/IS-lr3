@@ -1,0 +1,45 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.lvenv/
+# imported LR2 artifacts are local inputs
+data/corpus.jsonl
+data/claims_dev.jsonl
+data/claims_dev_labeled.jsonl
+data/claims_train.jsonl
+data/splits.json
+data/manifest.json
+data/lr2_source_runs/
+index/*.npy
+index/*.jsonl
+index/*.json
+runs/
+reports/generated/
+mlflow.db
+mlartifacts/
+lr3_artifacts.zip
+
+index/dev_*
+index/holdout_*
+index/dense_top5_check.json
+holdout_started.json
+holdout_generation_run.json
+holdout_generation_repeat_*.json
+
+# Generated analysis, indexes and experiment records
+reports/generated/
+dev_generation_run.json
+holdout_generation_run.json
+holdout_started.json
+index/dev_*
+index/holdout_*
+index/dense_top5_check.json
+lr3_artifacts.zip
+
+# Keep lightweight lineage manifests/passports in Git for review
+!data/splits.json
+!data/manifest.json
+!data/lr2_import_manifest.json
+!index/passport.json
+!index/manifest.json
