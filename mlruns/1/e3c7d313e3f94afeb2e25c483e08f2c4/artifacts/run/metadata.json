@@ -1,0 +1,40 @@
+{
+  "run_id": "dev_generation_20261208_180637_adc059",
+  "work": "LR3",
+  "experiment": "dev_generation",
+  "status": "completed",
+  "started_at": "2026-12-08T11:06:37.274349+00:00",
+  "commit": "419b19cc1df435ade66bd074573939838a305a59",
+  "versions": {
+    "python": "3.14.10",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.22.2",
+    "torch": "2.14.0",
+    "openai": "2.54.0",
+    "mlflow": "3.18.0"
+  },
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "weights_format": "FP16",
+  "server": "vLLM",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "endpoint": "http://127.0.0.1:8000/v1",
+  "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+  "temperature": 0.0,
+  "input_token_budget": 2048,
+  "effective_budget": 2048,
+  "prompt_hashes": {
+    "system.txt": "10c3dfec0b98bebf737ef9dfa3ccaf4434db8476c1b34674b76f92851d6900ab",
+    "rag_user.txt": "fba46f37e9e88d041df17f5d9663e255e757c1784be1da153eabd944506fe39b"
+  },
+  "schema_sha256": "80f146e409affe43a5966473e65f6a20a7cf545c5380e2455544ce98b0d64fcf",
+  "config_sha256": "17d3bf9a13cba6454fa5e8432b0091341d3a1abd331d9da9ea0d1dcbe770ebd4",
+  "endpoint_sha256": "15c186c95dc8b46527ff0733cc2bfee24f7160fe049846e3a0a149b7e70e4478",
+  "retrieval_sha256": "cb2e03db5adac2baca6450e773c4c3813b1a68cc3020c50cfbbd986ba4ab30eb",
+  "cross_encoder_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "dense_baseline_note": "No fully compatible LR2 RAG k=3 baseline found; Dense will be rerun on dev.",
+  "ended_at": "2026-12-08T11:09:35.045625+00:00",
+  "records": 270
+}
