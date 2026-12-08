@@ -1,0 +1,65 @@
+{
+  "selected_variant": "rrf_ce",
+  "dev_ranking": [
+    {
+      "variant": "rrf_ce",
+      "mrr@3": 0.7972222222222222,
+      "recall@3": 0.8444444444444446,
+      "simplicity_rank": 2
+    },
+    {
+      "variant": "rrf",
+      "mrr@3": 0.7472222222222221,
+      "recall@3": 0.8269444444444445,
+      "simplicity_rank": 1
+    },
+    {
+      "variant": "bm25",
+      "mrr@3": 0.7,
+      "recall@3": 0.7652777777777778,
+      "simplicity_rank": 0
+    }
+  ],
+  "selection_rule": {
+    "candidates": [
+      "bm25",
+      "rrf",
+      "rrf_ce"
+    ],
+    "primary_metric": "mrr@3",
+    "tie_break_metrics": [
+      "recall@3"
+    ],
+    "simplicity_order": [
+      "bm25",
+      "rrf",
+      "rrf_ce"
+    ],
+    "rule": "Choose the candidate with highest dev MRR@3; ties broken by highest dev Recall@3; exact tie broken by simplest candidate in the declared order.",
+    "dense_role": "baseline only; never a selection candidate",
+    "holdout_policy": "selection.json is frozen before any holdout retrieval or generation"
+  },
+  "selection_rule_sha256": "cdc115e1ed688b58876014b09e40d13b938ee803232033cec18bdd55fe384510",
+  "selection_rule_frozen_before_experiments": true,
+  "selected_at": "2026-12-08T11:11:39.876934+00:00",
+  "git_commit": "f9cdc6f1eb8e57f2d2d43e1fdc9a422afb853d11",
+  "git_worktree_dirty": false,
+  "config_sha256": "17d3bf9a13cba6454fa5e8432b0091341d3a1abd331d9da9ea0d1dcbe770ebd4",
+  "endpoint_sha256": "15c186c95dc8b46527ff0733cc2bfee24f7160fe049846e3a0a149b7e70e4478",
+  "schema_sha256": "80f146e409affe43a5966473e65f6a20a7cf545c5380e2455544ce98b0d64fcf",
+  "prompt_hashes": {
+    "system.txt": "10c3dfec0b98bebf737ef9dfa3ccaf4434db8476c1b34674b76f92851d6900ab",
+    "rag_user.txt": "fba46f37e9e88d041df17f5d9663e255e757c1784be1da153eabd944506fe39b"
+  },
+  "dev_metrics_sha256": "006d457ebf7535bd9563949dd59bce71080fdd03193eee0a30d2eeff12256071",
+  "dev_rankings_sha256": "cb2e03db5adac2baca6450e773c4c3813b1a68cc3020c50cfbbd986ba4ab30eb",
+  "dev_data_manifest_sha256": "e2f0b9bef74916e298f9d92e22e4a9b9347e8d8403c13bffaaee006e35365aba",
+  "lr2_import_manifest_sha256": "1ce9074dd2bdc6e0dfe0fe6b74ae7f9399b214f98867c46bd516b58a88f9d2c5",
+  "dense_passport_sha256": "91bb1d8d35daccf661ff0ac29fe38f0403c274fc1e499ae3202a6e691bebb240",
+  "dense_index_manifest_sha256": "39f3036e474295688cad0de8d5eee30069ea32a953d12cfe0a53068feba44d2f",
+  "dev_retrieval_manifest_sha256": "6e25966919f687fd321532a6a1521ea3e7d9877c8e6e4900c84311d0b42b1ee1",
+  "dev_generation_results_sha256": "21d1818dbbd9a16c14be350d4038225c3c2c4059918a0ae3e89d6522b976d075",
+  "dev_generation_metrics_sha256": "673e34c45c66fccd1a280985e31afe6a4c29f0f60a889d2155131ff290f1b181",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "holdout_policy": "No holdout-derived change to selection or parameters."
+}
