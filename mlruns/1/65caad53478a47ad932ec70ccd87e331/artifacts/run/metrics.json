@@ -1,0 +1,84 @@
+{
+  "generation": {
+    "dense": {
+      "n": 210,
+      "accuracy": 0.6428571428571429,
+      "class_recall": {
+        "SUPPORT": 0.7659574468085106,
+        "CONTRADICT": 0.7058823529411765,
+        "NOINFO": 0.47560975609756095
+      },
+      "correct_citation_fraction_positive": 0.5546875,
+      "rationale_transmitted_fraction_positive": 0.8984375,
+      "parse_errors": 0,
+      "citation_validation_errors": 1,
+      "prompt_token_budget_violations": 0,
+      "api_errors": 0
+    },
+    "rrf_ce": {
+      "n": 210,
+      "accuracy": 0.638095238095238,
+      "class_recall": {
+        "SUPPORT": 0.8191489361702128,
+        "CONTRADICT": 0.6470588235294118,
+        "NOINFO": 0.4268292682926829
+      },
+      "correct_citation_fraction_positive": 0.6015625,
+      "rationale_transmitted_fraction_positive": 0.953125,
+      "parse_errors": 0,
+      "citation_validation_errors": 0,
+      "prompt_token_budget_violations": 0,
+      "api_errors": 0
+    }
+  },
+  "paired_dense_to_selected": {
+    "paired_n": 210,
+    "fixed": 10,
+    "broken": 11,
+    "both_correct": 124,
+    "both_wrong": 65
+  },
+  "retrieval": {
+    "dense": {
+      "hit@3": 0.8984375,
+      "recall@3": 0.890625,
+      "mrr@3": 0.8606770833333334,
+      "hit@20": 0.984375,
+      "recall@20": 0.984375,
+      "mrr@20": 0.8737289186507936,
+      "n_q_plus": 128
+    },
+    "bm25": {
+      "hit@3": 0.8671875,
+      "recall@3": 0.8509114583333333,
+      "mrr@3": 0.7994791666666667,
+      "hit@20": 0.9609375,
+      "recall@20": 0.94921875,
+      "mrr@20": 0.8146301181457432,
+      "n_q_plus": 128
+    },
+    "rrf": {
+      "hit@3": 0.890625,
+      "recall@3": 0.87890625,
+      "mrr@3": 0.8372395833333334,
+      "hit@20": 1.0,
+      "recall@20": 0.99609375,
+      "mrr@20": 0.8534841705945735,
+      "n_q_plus": 128
+    },
+    "rrf_ce": {
+      "hit@3": 0.953125,
+      "recall@3": 0.9303385416666666,
+      "mrr@3": 0.8684895833333333,
+      "hit@20": 1.0,
+      "recall@20": 0.99609375,
+      "mrr@20": 0.8758342352092352,
+      "n_q_plus": 128
+    }
+  },
+  "holdout_class_distribution": {
+    "SUPPORT": 94,
+    "CONTRADICT": 34,
+    "NOINFO": 82
+  }
+}
