@@ -15,10 +15,7 @@ index/*.npy
 index/*.jsonl
 index/*.json
 runs/
-reports/generated/
-mlflow.db
 mlartifacts/
-lr3_artifacts.zip
 
 index/dev_*
 index/holdout_*
@@ -28,14 +25,12 @@ holdout_generation_run.json
 holdout_generation_repeat_*.json
 
 # Generated analysis, indexes and experiment records
-reports/generated/
 dev_generation_run.json
 holdout_generation_run.json
 holdout_started.json
 index/dev_*
 index/holdout_*
 index/dense_top5_check.json
-lr3_artifacts.zip
 
 # Keep lightweight lineage manifests/passports in Git for review
 !data/splits.json

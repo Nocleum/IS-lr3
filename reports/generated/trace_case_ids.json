@@ -1,0 +1,18 @@
+{
+  "rrf_changed_top3": {
+    "claim_id": "1089",
+    "gold_label": "SUPPORT"
+  },
+  "dense_found_bm25_missed": {
+    "claim_id": "756",
+    "gold_label": "SUPPORT"
+  },
+  "bm25_found_dense_missed": {
+    "claim_id": "1274",
+    "gold_label": "SUPPORT"
+  },
+  "reranking_changed_answer": {
+    "claim_id": "756",
+    "gold_label": "SUPPORT"
+  }
+}
