@@ -1,0 +1,73 @@
+{
+  "metrics": {
+    "dense": {
+      "n": 90,
+      "accuracy": 0.7222222222222222,
+      "class_recall": {
+        "SUPPORT": 0.7333333333333333,
+        "CONTRADICT": 0.7666666666666667,
+        "NOINFO": 0.6666666666666666
+      },
+      "correct_citation_fraction_positive": 0.5666666666666667,
+      "rationale_transmitted_fraction_positive": 0.85,
+      "parse_errors": 0,
+      "citation_validation_errors": 0,
+      "prompt_token_budget_violations": 0,
+      "api_errors": 0
+    },
+    "rrf": {
+      "n": 90,
+      "accuracy": 0.7555555555555555,
+      "class_recall": {
+        "SUPPORT": 0.8,
+        "CONTRADICT": 0.7666666666666667,
+        "NOINFO": 0.7
+      },
+      "correct_citation_fraction_positive": 0.5666666666666667,
+      "rationale_transmitted_fraction_positive": 0.8666666666666667,
+      "parse_errors": 0,
+      "citation_validation_errors": 0,
+      "prompt_token_budget_violations": 0,
+      "api_errors": 0
+    },
+    "rrf_ce": {
+      "n": 90,
+      "accuracy": 0.7777777777777778,
+      "class_recall": {
+        "SUPPORT": 0.8333333333333334,
+        "CONTRADICT": 0.8333333333333334,
+        "NOINFO": 0.6666666666666666
+      },
+      "correct_citation_fraction_positive": 0.5833333333333334,
+      "rationale_transmitted_fraction_positive": 0.8666666666666667,
+      "parse_errors": 0,
+      "citation_validation_errors": 0,
+      "prompt_token_budget_violations": 0,
+      "api_errors": 0
+    }
+  },
+  "paired_transitions": {
+    "dense_to_rrf": {
+      "paired_n": 90,
+      "fixed": 8,
+      "broken": 5,
+      "both_correct": 60,
+      "both_wrong": 17
+    },
+    "dense_to_rrf_ce": {
+      "paired_n": 90,
+      "fixed": 6,
+      "broken": 1,
+      "both_correct": 64,
+      "both_wrong": 19
+    },
+    "rrf_to_rrf_ce": {
+      "paired_n": 90,
+      "fixed": 6,
+      "broken": 4,
+      "both_correct": 64,
+      "both_wrong": 16
+    }
+  },
+  "dense_baseline_note": "No fully compatible LR2 RAG k=3 baseline found; Dense will be rerun on dev."
+}
