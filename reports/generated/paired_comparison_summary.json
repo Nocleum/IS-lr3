@@ -1,0 +1,12 @@
+{
+  "n_paired": 90,
+  "dense_accuracy": 0.7222222222222222,
+  "selected_accuracy": 0.7777777777777778,
+  "both_correct": 64,
+  "both_wrong": 19,
+  "fixed": 6,
+  "broken": 1,
+  "net_change": 5,
+  "missing_dense": [],
+  "missing_selected": []
+}

@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .lvenv/
+utils/
 # imported LR2 artifacts are local inputs
 data/corpus.jsonl
 data/claims_dev.jsonl
