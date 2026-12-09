@@ -9,15 +9,41 @@ class ChatTokenCounter:
         self.exact=bool(getattr(self.tokenizer,'chat_template',None))
         self.mode='chat_template' if self.exact else 'tokenizer_serialized_fallback'
 
-    def count(self,messages):
+    def count(self, messages):
         if self.exact:
-            ids=self.tokenizer.apply_chat_template(messages,tokenize=True,add_generation_prompt=True)
-            if hasattr(ids,'tolist'): ids=ids.tolist()
-            if ids and isinstance(ids[0],list): ids=ids[0]
-            return len(ids)
-        text='\n'.join(f"{m['role'].upper()}: {m['content']}" for m in messages)+'\nASSISTANT:'
-        return len(self.tokenizer(text,add_special_tokens=True,truncation=False)['input_ids'])
+            ids = self.tokenizer.apply_chat_template(
+                messages,
+                tokenize=True,
+                add_generation_prompt=True,
+            )
 
+            # BatchEncoding: извлекаем именно token IDs,
+            # а не количество сообщений.
+            if hasattr(ids, "input_ids"):
+                ids = ids["input_ids"]
+
+            if hasattr(ids, "tolist"):
+                ids = ids.tolist()
+
+            if ids and isinstance(ids[0], list):
+                ids = ids[0]
+
+            return len(ids)
+
+        text = "\n".join(
+            f"{m['role'].upper()}: {m['content']}" for m in messages
+        ) + "\nASSISTANT:"
+
+        if self.tokenizer is not None:
+            return len(
+                self.tokenizer(
+                    text,
+                    add_special_tokens=True,
+                    truncation=False,
+                )["input_ids"]
+            )
+
+        return max(1, (len(text) + 2) // 3)
 
 def _system(): return Path('prompts/system.txt').read_text(encoding='utf-8').strip()
 def _user_template(): return Path('prompts/rag_user.txt').read_text(encoding='utf-8').strip()
